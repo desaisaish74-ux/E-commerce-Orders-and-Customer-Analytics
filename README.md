@@ -1,4 +1,4 @@
-# E-Commerce-Customers-Orders-Analysis
+# E-Commerce-Orders-Customers-Analysis
 Built a self-initiated end-to-end E-Commerce analytics project using MySQL and Power BI.
 📌 Project Overview
 
